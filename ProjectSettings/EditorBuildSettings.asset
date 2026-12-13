@@ -6,6 +6,18 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 8ce69f0655eb1b2409d5bd609634176f
+  - enabled: 1
+    path: Assets/Scenes/Memorama.unity
+    guid: 818610729c6de6b44ba526622f9112de
+  - enabled: 1
+    path: Assets/Scenes/CalculoEncadenado.unity
+    guid: a1f059278f3f5054a99bf70622f31a14
+  - enabled: 1
+    path: Assets/Scenes/Figuras.unity
+    guid: 6412303425d066249868cc5b2d171c05
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
